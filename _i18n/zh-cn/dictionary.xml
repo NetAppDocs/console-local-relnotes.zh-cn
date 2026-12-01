@@ -127,4 +127,153 @@
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*选择源卷时的更多详细信息*：卷列表现在显示卷类型、卷样式、SnapLock 类型、现有保护和保护运行状况。现有保护列更宽，因此您可以看到所有保护指标（快照、复制和备份）。</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支持保护 Azure China North 3 区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure China North 3 区域（21Vianet）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure Government 区域保持不变。</block>
+  <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理功能</block>
+  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理功能可帮助您设置、保护和维护 NetApp Console 本地部署，包括访问、网络连接、审核、支持数据、迁移和 VM。在升级之前，请检查入站端口更改，因为被阻止端口上的连接将停止工作。</block>
+  <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">使用控制台操作角色控制对系统设置的访问</block>
+  <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">了解控制台操作角色</block>
+  <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">现在，您可以在 NetApp Console 本地部署的 Console &gt; System configurations 页面上控制谁可以配置设置以及谁只能查看设置。Console 操作管理员配置这些设置，而 Console 操作查看者则在不更改设置的情况下查看它们<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
+  <block id="7cb7bf88960c96375e181b80cd8fa6aa" category="section-title">在一个页面上添加成员并分配角色</block>
+  <block id="e9597070609b48004748c351348e14e4" category="inline-link">了解有关添加成员和分配角色的信息</block>
+  <block id="7dd022f20c92177733544846d476b4fb" category="inline-link">了解如何管理成员访问权限</block>
+  <block id="e86fcaff07541597e94d4050c9a25cfa" category="paragraph">您现在可以在 NetApp Console 本地部署中的一个页面上添加成员并分配角色，以便新用户更快地获得访问权限。您可以从一个可搜索的角色列表中进行选择，而不是角色类别。<block ref="835e635b021c8ebbe3264bbf7221c175" category="inline-link-rx"></block>和<block ref="ef2f1083bdddeee3289b89d92d014aa5" category="inline-link-rx"></block>。</block>
+  <block id="e7be50486d6ed37bbc34b92e023e9203" category="section-title">将角色分配给 Active Directory 组</block>
+  <block id="15fe08ef157f7539cb250da59131a49c" category="inline-link">了解 Active Directory 组角色</block>
+  <block id="1e752c3555b51359d494aef8fe006c22" category="inline-link">了解 Active Directory 集成</block>
+  <block id="cbcc8636b0b5e5bdd8daf1db19c3df9a" category="paragraph">现在，您可以在 NetApp Console 本地部署中将 Active Directory 组添加为联合组，并为其分配组织、文件夹或群组级别的访问角色，从而更快地加入目录支持的团队。<block ref="c2105ce58f6cd22a0ed268e5a0b736e5" category="inline-link-rx"></block> 和<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="050861555c45df44ce03a8161a6d1246" category="section-title">通过多个域控制器保持身份验证可用</block>
+  <block id="daaab713ee7e8d740ee73d656334bcbe" category="paragraph">现在，您可以添加备份域控制器，以便在主域控制器发生故障时，使目录身份验证仍可用于 NetApp Console 本地部署。您还可以使用 UPN 或 Bind DN 进行连接，将目录搜索限制为特定 OU，并在不删除 Active Directory 集成的情况下对其进行更新<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="c5dfedcfba2455266e12ef6f6c53eb9f" category="section-title">在 Active Directory 中断期间保持访问权限</block>
+  <block id="db91fef321c63ada41144d503ad77aed" category="inline-link">了解本地管理员用户</block>
+  <block id="ec569107fc782efa10da677bb609e371" category="paragraph">现在，您可以启用本地管理员用户，以便在 Active Directory 不可用或没有组织管理员可用时保留对 NetApp Console 本地部署的紧急访问权限。在中断期间使用它来管理用户和更新角色<block ref="7badcaad4f2844e33466dc9ae4b69f5b" category="inline-link-rx"></block>。</block>
+  <block id="b4358b02a9f163c87da1a01264109625" category="section-title">通过代理路由出站流量</block>
+  <block id="424593ff13f74e5f93039816ee96c32f" category="inline-link">了解代理服务器配置</block>
+  <block id="dbc994f7c820563e7b6436256b4919dd" category="paragraph">现在，您可以配置显式或透明代理服务器，以便 NetApp Console 本地部署的出站 Internet 流量遵循组织的网络策略。<block ref="07558127404bc9ab361b6861ce1b69d4" category="inline-link-rx"></block>。</block>
+  <block id="38126b0178da4e0a43f0df630528ea09" category="section-title">使用 CA 签名的证书保护连接</block>
+  <block id="215fe504e565ace3dcd6beab6077261e" category="inline-link">了解 CA 签名的 HTTPS 证书</block>
+  <block id="e82177644201091de0eb542860bf67f7" category="paragraph">您现在可以为 NetApp Console 本地部署安装 CA 签名的 HTTPS 证书，以便连接符合组织的安全策略。<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block></block>
+  <block id="577450cfdbe40adb86f62e7cd1052921" category="section-title">在审核页面中查看控制台助理工作流程</block>
+  <block id="224a53836ed826f196afab0e62378030" category="inline-link">了解如何查看控制台助理工作流程</block>
+  <block id="ac9af2b46c2d51dc52a1a60546819847" category="paragraph">您现在可以在 NetApp Console 本地部署的“审核”页面中找到 Console 助理工作流以及其他已审核的操作。展开工作流以查看其详细信息，包括系统建议。<block ref="a9f162a34f10c4778a153ba661d5da44" category="inline-link-rx"></block></block>
+  <block id="f2f4f81a65ada20df313ab59aa5eb5a9" category="section-title">使用关联 ID 跟踪 ONTAP 更改的操作</block>
+  <block id="e896cb07f57df2295d83b300439d9537" category="inline-link">了解如何将控制台操作跟踪到 ONTAP</block>
+  <block id="7b6085e9ae014c900f0a7e42815e35d8" category="paragraph">您现在可以跟踪 NetApp Console 本地部署中的操作所引发的 ONTAP 更改。Console 本地部署将一个关联 ID 添加到审核事件、ONTAP 审核日志以及对已更改的 ONTAP 对象的注释中，以便您可以在 SIEM 工具中构建一个时间轴。<block ref="7a79d97d7ded8e44e86d468f3f943869" category="inline-link-rx"></block>。</block>
+  <block id="08b47c7d33544e42103f8b6eb8824201" category="section-title">将审核日志导出到 Webhook 目标</block>
+  <block id="010d658ce881c0f74d4b5c13304447a8" category="inline-link">了解有关导出审核日志的信息</block>
+  <block id="bc12513c8cb3a7b54b69d49275bc3d81" category="paragraph">现在，您可以将审核日志从 NetApp Console 本地部署导出到 Webhook 目标，以便外部应用程序可以在记录的操作需要注意时通知您的团队或启动审核工作流程。<block ref="8ccfaf27e86837f5d2d3f67bf88ba582" category="inline-link-rx"></block>。</block>
+  <block id="e3749f4c91ea71e072329af954b61a7a" category="section-title">更改 AutoSupport 向 NetApp 支持部门发送日志和警报的时间</block>
+  <block id="64bbb89707268ca4ecbd54198eb59e38" category="inline-link">了解 AutoSupport 配置</block>
+  <block id="b504b6e8df0e1737dec8e4e0ec05836b" category="paragraph">您现在可以在 NetApp Console 本地部署中查看 AutoSupport 设置，并更改其向 NetApp Support 发送存储系统日志和警报的时间。AutoSupport 默认处于启用状态。<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block>。</block>
+  <block id="294d43e584c65d71669844628f39a0d6" category="section-title">在升级之前将连接移出被阻止的入站端口</block>
+  <block id="479f5b79ea8f835a8ca2c383098ad079" category="inline-link">了解 NetApp Console 本地部署的网络端口</block>
+  <block id="b87bab459653cda8b9ac9a2bf1e83cc1" category="paragraph">版本 5.1.0 阻止所有进入 NetApp Console 本地部署的入站流量，TCP 端口 22、443 和 6443 除外。使用其他端口（例如用于 Web 接口的 TCP 端口 9083）的集成在安装或升级后会停止工作，因此请在升级前将其移动到允许的端口（例如端口 443 上的 HTTPS）<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
+  <block id="e9cfc6fc50b59a87e2895e280a551232" category="section-title">从 Active IQ Unified Manager 迁移</block>
+  <block id="fdc609c4afe680826af3d7c953e302ab" category="inline-link">了解迁移规划</block>
+  <block id="f33a08416e0671f5fc1ce54207ff8527" category="inline-link">了解如何从 Unified Manager 迁移</block>
+  <block id="e895e9c0b7655441a6b2919a780b5bae" category="paragraph">您现在可以在一次引导式迁移中将 Active IQ Unified Manager 集群、用户和设置移动到 NetApp Console 本地部署，然后导入 90 天的历史数据以保留趋势。<block ref="b916542514db04f93fe1c7f1e9c377d8" category="inline-link-rx"></block> 和<block ref="5ee4b8b21ccc2fef2515de6b5f076289" category="inline-link-rx"></block>。</block>
+  <block id="40133cf27ca82562c5229674846478f2" category="section-title">选择部署规模，稍后再增加</block>
+  <block id="92212e588a562273bb6807d06fea0bc8" category="inline-link">了解如何从 OVA 安装</block>
+  <block id="f8b60c1349857bb1ab57d59855d09fdd" category="inline-link">了解有关增加虚拟机大小的信息</block>
+  <block id="8f53a497d16b02c4353df0cab5bf72cb" category="paragraph">现在，您可以根据计划管理的存储系统数量，在安装 NetApp Console 本地部署时选择小型、中型或大型部署规模。您可以随着环境的增长而增加规模，但不能回退到较小的规模。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="058a54755e3d4b02e2a62b9a7c73b53f" category="section-title">更改 Pod 和服务网络 CIDR</block>
+  <block id="c0941033059e665b16379efffee88598" category="inline-link">了解如何更改 Pod 和服务网络 CIDR</block>
+  <block id="555c93a7198d801b1763f2a4bc6cacdb" category="paragraph">现在，当默认范围与您的网络冲突时，您可以从维护控制台更改 NetApp Console 本地部署的内部 pod 和服务网络范围。此更改将重新启动虚拟机，因此请计划停机时间<block ref="b71c709f52c9809d294c17b2926895e7" category="inline-link-rx"></block>。</block>
+  <block id="566ccd27e9d21ed0e7f05024df798f41" category="section-title">获取 VM 资源、证书到期和配置更改失败的警报</block>
+  <block id="9cee24f57123c411bc9f7bf324a0d4be" category="inline-link">了解控制台本地部署虚拟机警报</block>
+  <block id="5c8800ee3f70d88c73ec1a781731ee83" category="paragraph">现在，您可以了解 NetApp Console 本地部署虚拟机的 CPU、内存或磁盘空间何时不足，以便在服务变慢或发生故障之前添加资源。“警报”页面还会显示 TLS 证书何时即将到期，或者配置更改（如代理或部署大小更改）何时失败<block ref="2d4092515a652b7297008165fc99ec1b" category="inline-link-rx"></block>。</block>
+  <block id="19ef0a17169127e5e199d0bb3b699667" category="section-title">存储管理功能</block>
+  <block id="f61b88feeda5d40c147a5f5b768d1110" category="paragraph">存储管理功能可帮助您添加、配置、监控和保护 Console 本地部署管理的存储系统，并响应其警报和事件。</block>
+  <block id="3d29b5d6df7c686420c77974bdab4d3a" category="section-title">使用存储角色管理通知</block>
+  <block id="260f6136c7d4aaafed58f767d5b36b80" category="inline-link">了解存储角色权限</block>
+  <block id="23fb9bb9ee29c7e3c7f8805b1bfaf130" category="inline-link">了解通知规则</block>
+  <block id="e957d330ed49c64888ee25b0146762b3" category="paragraph">存储管理员现在可以在 NetApp Console 本地部署中查看、创建、修改和删除警报通知规则。存储查看者可以在不更改规则的情况下查看通知。<block ref="eebda3633b28ebaa294ea241954fa76d" category="inline-link-rx"></block> 和<block ref="8e28aafb71e169d9cec6a622dfa3078e" category="inline-link-rx"></block>。</block>
+  <block id="c31ee14fd481b4edb8b96c38d89ace4d" category="section-title">在警报旁边查看事件</block>
+  <block id="d4567951b020b00b85b1dd539b8fea66" category="inline-link">了解有关查看事件的信息</block>
+  <block id="81f5a9e00e54dc57b6145f4da8acd349" category="inline-link">了解警报和事件</block>
+  <block id="bb7825245247ab794a6d5dfeda08488c" category="paragraph">现在，您可以在“警报概述”页面的“事件”选项卡上查看事件的实时动态，例如自动调整卷大小或 Autonomous Engine 操作，与有状态警报分开。<block ref="903f8ba8c8b1f14265dc9bfa8968b275" category="inline-link-rx"></block>和<block ref="fe7468c5077598b8ffda28852c4100f1" category="inline-link-rx"></block>。</block>
+  <block id="a55de3d646751c880d64f40a29007c82" category="section-title">针对警报、事件或两者的路由通知</block>
+  <block id="58665fb716c8a87e96ff413837c10c1d" category="inline-link">了解有关配置通知规则的信息</block>
+  <block id="15bb8546b310889a8bb69ec973363657" category="paragraph">您现在可以创建与警报、事件或两者匹配的通知规则，其条件范围限定为机队、系统或存储类。这使您可以通过已用于警报的相同通知渠道来路由操作事件（例如作业完成）<block ref="c292fe9886ef10a841cf07798332d3ff" category="inline-link-rx"></block>。</block>
+  <block id="4213ca987b822956b4463ebe7e87f004" category="section-title">查看和自定义警报监控器</block>
+  <block id="22a4f5b41823e3ef1367d7dc5dcd98cf" category="inline-link">了解警报和事件监视器</block>
+  <block id="cb444d0d8e058359bbb37138c33c0279" category="paragraph">现在，您可以在 NetApp Console 本地部署的“监视器”页面上查看 NetApp 提供的每个警报监视器和事件监视器。您可以启用或禁用警报监视器并调整其阈值。<block ref="afdb93193436f24f2754b8e92dd9c132" category="inline-link-rx"></block></block>
+  <block id="e0d5ccb61335e2b89568cf77bf531704" category="section-title">监控整个机群清单的保护和健康状况</block>
+  <block id="2a9328b03dc073e898753f8d7555ec70" category="inline-link">了解如何使用清单监控机群</block>
+  <block id="ef6a49aeb2fbc2184a031dbc8e687665" category="paragraph">现在，您可以查看整个机群的保护范围和关系运行状况，并监控跨系统、SVM、卷等的硬件和运行状况。新的“保护”和“运行状况”视图加入了 NetApp Console 本地部署机群清单中的“容量”、“性能”和“安全”视图<block ref="9f37add5377464af27b1d269e4808f0d" category="inline-link-rx"></block>。</block>
+  <block id="2e17bc958f6a5c2b92c6fe29ea652b06" category="section-title">使用标签标记和整理存储</block>
+  <block id="a0aa3b4f9d191af4ac6fe34a03dbfafb" category="inline-link">了解标签</block>
+  <block id="8286b0be90972af55eb7d1285cdfb574" category="paragraph">您现在可以创建标签目录和组织范围的标签规则，并在发现或配置期间将标签手动应用于系统、SVM、卷和 LUN。分配标签管理员角色以管理目录，分配标签用户角色以应用标签<block ref="101b2994f8d06499d3a59ecdb1842e7f" category="inline-link-rx"></block>。</block>
+  <block id="d1c385cc27324f9b04c81c1ab80a7635" category="section-title">配置存储时获取系统建议</block>
+  <block id="ffbd49404635d506378cb78828981db4" category="inline-link">了解有关配置存储的信息</block>
+  <block id="7f23b39c7d2a0a1c871d8645079848cd" category="paragraph">现在，当您使用存储类配置卷或 LUN 时，您可以从最推荐的系统中进行选择，这些系统根据其与存储类策略的匹配程度进行排名。卷和 LUN 的创建现在作为后台作业运行，并且在启动、完成或失败时您会收到通知<block ref="b7982b4f08da6438ba647cca592f7c2a" category="inline-link-rx"></block>。</block>
+  <block id="91c74974153510715ee25cc1f92d2603" category="section-title">将存储类与现有卷关联</block>
+  <block id="0d0642f2a49ea1c6a80410fb242c7cc0" category="inline-link">了解如何将存储类与卷关联</block>
+  <block id="cf50d53dfc13356d113f6ad474a0a9e4" category="paragraph">您现在可以在 NetApp Console 本地部署中关联、更改或删除现有卷的存储类，以便根据该类监控该卷<block ref="1d76f6ab253b70bff54152821f109786" category="inline-link-rx"></block>。</block>
+  <block id="55feb2c1b6ebf5802fc04b44adb8b3f7" category="section-title">开启存储类漂移的自动修复</block>
+  <block id="736bf42d54d6d706febecdc648930b74" category="inline-link">了解如何修复存储类偏移</block>
+  <block id="6f3442c8bd53316caddb3e5a2ef3cefd" category="paragraph">现在，您可以为系统定义的存储类打开自动修复，以便 NetApp Console 本地部署在匹配的漂移警报触发时还原预期的自动增长或 Snapshot 策略设置<block ref="e03e1b5269de379452f2ce50e528ce2d" category="inline-link-rx"></block>。</block>
+  <block id="51d3858d115054709ed659e70da0de60" category="section-title">添加 StorageGRID 和 E 系列系统</block>
+  <block id="adf18a387ba8f848ab8d5704f38a18f5" category="inline-link">了解如何添加系统</block>
+  <block id="4801f431b452f7416e5a2ca91e0fdbb8" category="paragraph">现在，除了本地 ONTAP 集群之外，您还可以使用相同的引导式添加系统流程，将 StorageGRID 和 E 系列系统添加到 NetApp Console 本地部署。<block ref="e6d8617cd343473a5c9f3ad433f8a93d" category="inline-link-rx"></block>。</block>
+  <block id="8c7129536a7a20d2eef949799bf58ad6" category="section-title">分组和批量修复警报</block>
+  <block id="4cb2fd0e49e193363c34815a9efa86fe" category="inline-link">了解有关警报修复操作的信息</block>
+  <block id="3e122e18da94f5733da18a7b0fecae00" category="paragraph">现在，您可以从“可修复的警报”选项卡中查看按警报规则分组的警报，并在整个组中应用单一修复操作或解除，而不是单独处理每个警报<block ref="9aec00b5ed76884a83905313aa93bfa4" category="inline-link-rx"></block>。</block>
+  <block id="55ade3d27d91fd25357b9f15337e59f3" category="section-title">在主页上查找可补救的警报组</block>
+  <block id="5519ade14fb63485514347c092defb23" category="inline-link">了解主页指标</block>
+  <block id="abc7a43a6c8a481da82704a564c88af6" category="paragraph">您现在可以直接从 NetApp Console 本地部署的主页查看可以修复的警报组。此列表将替换“推荐的补救措施”卡片<block ref="9b3f2d86c2480a1944b14aed4d014fc9" category="inline-link-rx"></block>。</block>
+  <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">规划和监控 ONTAP 升级</block>
+  <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">了解 ONTAP 升级</block>
+  <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">了解有关监控升级的信息</block>
+  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">您现在可以从升级控制面板查看整个机群的升级准备情况、CVE 暴露情况和 ONTAP 版本分布，并通过自动预检查和后检查来规划单系统升级。跟踪正在进行的升级，并查看整个机群的升级历史记录。ONTAP 升级是 NetApp Console 本地部署中的技术预览。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
+  <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">监控 MetroCluster 机群关系</block>
+  <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">了解 MetroCluster 机群支持</block>
+  <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">现在，您可以在与其他保护关系相同的机群视图中跟踪 ONTAP MetroCluster 保护关系及其运行状况。<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block>。</block>
+  <block id="8afe192589869dcf7f31ef3c919340eb" category="section-title">监控 E-Series 和 StorageGRID 警报</block>
+  <block id="713ceae517dbd9b4bc19b7748f6aea31" category="inline-link">了解 E-Series 警报</block>
+  <block id="47bfe166a13ec27b03af9b25e8148268" category="inline-link">了解 StorageGRID 警报</block>
+  <block id="a7d039639ec0232a971b726d9b913536" category="paragraph">您现在可以在 NetApp Console 本地部署中，在与 ONTAP 和 NetApp Backup and Recovery 警报相同的“警报”页面上监控 E-Series 和 StorageGRID 警报。每个警报都包含严重性和影响区域，并且您可以将这些警报包含在通知规则中。<block ref="c407bf1302991c48adf0b88c7c89eec9" category="inline-link-rx"></block> 和<block ref="5ac284fca59283bf8cc67ea2724d1484" category="inline-link-rx"></block>。</block>
+  <block id="d115985d0e9cb53bdab7599089d965be" category="section-title">使用控制台助理进行指标、配置和 ONTAP 管理</block>
+  <block id="d5fc4106714e4828d2904733226a81fc" category="inline-link">了解受支持的控制台助手操作</block>
+  <block id="51c810a679a91a686c0add4faf680c15" category="paragraph">您现在可以在 NetApp Console 本地部署中使用控制台助手来分析容量和性能指标，获取调配建议或调配卷、LUN 和 CIFS/SMB 共享，并执行受支持的 ONTAP 管理操作。可用操作取决于您的角色。Console 助理是一项技术预览。<block ref="1cafa0067633f377283b377f244666c4" category="inline-link-rx"></block>。</block>
+  <block id="9486564bf3e93ad4ccf784cbb6ba5ac3" category="section-title">控制控制台助理在不询问的情况下执行的操作量</block>
+  <block id="b3f4bdf77350568247ee23a004478eb0" category="inline-link">了解如何在 Console 助手执行操作前询问时进行选择</block>
+  <block id="5d584f7349c0014ee0eb572e004047e7" category="paragraph">现在，您可以选择 Console 助理在 NetApp Console 本地部署中使用的功能以及每个功能的自主权，以便存储更改获得团队所需的审核。对于分析存储和管理存储，请选择关闭、要求批准每个新请求，或选择允许以让助理在未经批准的情况下继续操作。Console 助理是一项技术预览。<block ref="84ef4be88a97ee9a5f7009adf0dea206" category="inline-link-rx"></block>。</block>
+  <block id="3e484a8f03db4434901cd900281b8924" category="section-title">数据服务功能</block>
+  <block id="82e9ca8f5d05430203ccf0997b9c5a09" category="paragraph">数据服务功能将保护和恢复您数据的 NetApp 服务引入控制台本地部署中，并通过角色来控制谁可以使用各项服务。</block>
+  <block id="2163bfd097751fd168a95019c9bbbb4e" category="paragraph">控制台本地部署 5.1.0 包含以下数据服务版本。</block>
+  <block id="df644ae155e79abf54175bd15d75f363" category="cell">产品名称</block>
+  <block id="34b6cd75171affba6957e308dcbd92be" category="cell">版本</block>
+  <block id="26f9b73dcb7d75b93bb9e3723ce4baad" category="cell">自上一版本以来的更改</block>
+  <block id="cc6088539286339733631d73fb51774b" category="cell">NetApp Backup and Recovery</block>
+  <block id="3166695f5111bb49984dab9ce0b4fc77" category="cell">5.9.0</block>
+  <block id="a0f66fdbde042599d314470228f3ca6d" category="inline-link">NetApp Console 页面中的新增功能</block>
+  <block id="8e7ca4dfa3832c945740947f90fd04b7" category="cell">转到<block ref="242543b3adc9f1f783214aa9997396f2" category="inline-link-rx"></block>。</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="cell">NetApp Disaster Recovery</block>
+  <block id="d19eb187a7cd3e312e97d0d357da0464" category="cell">4.3.9</block>
+  <block id="f80eda857c05138074b68a18c2bd017b" category="inline-link">NetApp Disaster Recovery 页面中的新增功能</block>
+  <block id="7e65437cab8675b3bf8697b8e2e005eb" category="cell">Console 本地部署中的第一个版本。转到<block ref="71842d495847f4f1083f28799c46225e" category="inline-link-rx"></block>。</block>
+  <block id="482624343846ddb29f750bcc754132ea" category="section-title">使用 NetApp Disaster Recovery 保护和恢复 VMware 和 Kubernetes 应用程序</block>
+  <block id="262fd34ac17fc3795ec399a2830aee77" category="inline-link">了解灾难恢复角色</block>
+  <block id="67a4b4d0a88d7fc6b0ef85b232ef7613" category="inline-link">了解数据服务</block>
+  <block id="8469c195211b885c3a4a06c9164b8118" category="paragraph">您现在可以在 NetApp Console 本地部署中使用 NetApp Disaster Recovery 来保护您的 VMware 和 Kubernetes 应用程序，并在中断、故障或计划内维护后恢复它们。灾难恢复角色控制谁可以使用该服务。<block ref="81d23a0768e7e65fd0fb82b01c1ba0de" category="inline-link-rx"></block> 和<block ref="588f6912530b04a4d4918457f4fa07c1" category="inline-link-rx"></block>。</block>
+  <block id="0dcaadda8d68cc74b07c19a6eb8bbf9e" category="section-title">管理 AWS 和 Azure 凭据以用于 NetApp Backup and Recovery</block>
+  <block id="62cb0af52eacb7fdaac21cdbfd8d84f1" category="inline-link">了解 AWS 凭据</block>
+  <block id="1e2942e4091cbdd6e3ccf5482661bf65" category="inline-link">了解 Azure 凭据</block>
+  <block id="826c9df3d58bb0334902d5562fd13d82" category="paragraph">现在，您可以使用存储在 NetApp Console 本地部署中的 AWS 或 Azure 凭据将 NetApp Backup and Recovery 连接到云备份目标，并为不同的帐户或访问范围管理单独的凭据集。<block ref="d3a422dd72ea6785ca607d1fdbda22d4" category="inline-link-rx"></block> 或<block ref="938a370b622d6d206c1d0051efc539b9" category="inline-link-rx"></block>。</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Console 本地部署 GA 版本支持</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">在此版本中，NetApp Backup and Recovery 现在支持所有工作负载的 NetApp Console 本地部署 GA 版本。NetApp Console 本地部署是 NetApp Console 的独立部署，您可以将其安装在自己的基础架构上。GA 版本带来了以下新功能：</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*Amazon S3 作为备份目标*：您现在可以将本地 ONTAP 卷（包括 FlexGroup 卷）备份到 Amazon S3 并从这些备份还原。您可以创建新存储桶或使用现有存储桶，并使用 DataLock 来保护备份免遭删除和修改。</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*Azure Blob 存储作为备份目标*：您现在可以将本地 ONTAP 卷（包括 FlexGroup 卷）备份到 Azure Blob 存储并从这些备份还原。您可以创建新的存储帐户或使用现有的存储帐户。</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*将兼容 S3 的对象存储作为备份目标*：除了 StorageGRID 和 ONTAP S3 之外，您现在还可以将本地 ONTAP 卷备份到第三方兼容 S3 的对象存储（例如 Wasabi 或 MinIO）。兼容 S3 的对象存储不支持 DataLock、归档和 MetroCluster 配置。</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*将 StorageGRID 归档到 AWS 或 Azure*：您现在可以将较旧的 StorageGRID 备份分层到 Amazon S3（S3 Glacier 或 S3 Glacier Deep Archive）或 Azure Blob 存储，以实现低成本的长期保留。</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLink 支持*：您现在可以通过 VPC 中的专用 S3 接口端点（而不是公共 S3 端点）将备份流量发送到 Amazon S3。</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Link 支持*：NetApp Backup and Recovery 现在可以为您选择的子网中的存储帐户创建 Azure 专用终结点，以便备份流量保留在您的专用网络上。</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*代理支持*：NetApp Backup and Recovery 现在可以通过您在 NetApp Console 本地部署中配置的代理发送云流量。支持需要或不需要登录的显式代理，以及使用您的 CA 证书检查 TLS 流量的显式代理。不支持透明代理。</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFS 卷上的索引目录*：您现在可以将 ONTAP Volumes Search &amp; Restore 使用的索引目录存储在您选择的 ONTAP NFS 卷上，而不是 NetApp Console 本地部署集群的本地存储上。</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">NetApp Console 本地部署不支持将 Google Cloud Storage 作为备份目标。</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console 本地部署文档</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">有关 NetApp Console 本地部署的详细信息，请参阅<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>。</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 工作负载增强</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在本版本中，NetApp Backup and Recovery 为 Kubernetes 工作负载引入了以下增强功能：</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*对 air-gapped 资源的 GA 支持*：如果在 NetApp Console 本地部署中运行 NetApp Backup and Recovery，则可以发现、保护和恢复 air-gapped Kubernetes 资源。此功能不再处于预览状态，现已在此版本中正式可用。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
 </blocks>
