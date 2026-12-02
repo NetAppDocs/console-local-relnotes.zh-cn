@@ -276,4 +276,6 @@
   <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">版本 5.1.0 会阻止所有进入 NetApp Console 本地部署的入站流量，TCP 端口 22、443 和 6443 除外。使用其他端口的集成（例如用于 Web 界面的 TCP 端口 9083）在安装或升级后将停止工作，因此在升级之前，请将它们移至允许的端口（例如端口 443 上的 HTTPS）。仅保持所需的最小端口打开可显著改善您的安全状况。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block></block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">根据您的 NetApp 环境规模选择部署方式</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">现在，您可以根据计划管理的存储系统数量，在安装 NetApp Console 本地部署时选择小型、中型或大型（预览）部署大小。您可以随着环境的增长而增加大小，但不能回退到较小的大小。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和 <block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">正式发布（GA）中支持的 Oracle Database 工作负载</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作负载支持不再处于预览状态，现在在 NetApp Backup and Recovery 中正式可用（GA）。</block>
 </blocks>
