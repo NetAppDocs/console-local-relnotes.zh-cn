@@ -128,7 +128,6 @@
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支持保护 Azure China North 3 区域中托管的卷*：您现在可以将 ONTAP 卷备份到 Azure China North 3 区域（21Vianet）中的 Azure Blob 存储。此支持适用于 Cloud Volumes ONTAP 和本地 ONTAP 系统。商业 Azure 和 Azure Government 区域保持不变。</block>
   <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理功能</block>
-  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理功能可帮助您设置、保护和维护 NetApp Console 本地部署，包括访问、网络连接、审核、支持数据、迁移和 VM。在升级之前，请检查入站端口更改，因为被阻止端口上的连接将停止工作。</block>
   <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">使用控制台操作角色控制对系统设置的访问</block>
   <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">了解控制台操作角色</block>
   <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">现在，您可以在 NetApp Console 本地部署的 Console &gt; System configurations 页面上控制谁可以配置设置以及谁只能查看设置。Console 操作管理员配置这些设置，而 Console 操作查看者则在不更改设置的情况下查看它们<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
@@ -272,10 +271,11 @@
   <block id="ef4afb9fbd9622825684307da6dfbba5" category="paragraph">您现在可以为 NetApp Console 本地部署安装 CA 签名的证书，并满足组织的安全策略。<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block>。</block>
   <block id="4158afd9f5288175c767479bf9e1ebf4" category="section-title">启用 AutoSupport 并向 NetApp 技术支持发送日志</block>
   <block id="5de3ad470dc41ab5e9b1710f25016cb1" category="paragraph">AutoSupport 现已可用并默认启用。您可以将其打开或关闭，并选择将日志发送给 NetApp 支持部门的星期几和时间。您还可以按需发送 AutoSupport 消息。<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block></block>
-  <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">版本 5.1.0 会阻止所有进入 NetApp Console 本地部署的入站流量，TCP 端口 22、443 和 6443 除外。使用其他端口的集成（例如用于 Web 界面的 TCP 端口 9083）在安装或升级后将停止工作，因此在升级之前，请将它们移至允许的端口（例如端口 443 上的 HTTPS）。仅保持所需的最小端口打开可显著改善您的安全状况。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block></block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">根据您的 NetApp 环境规模选择部署方式</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">现在，您可以根据计划管理的存储系统数量，在安装 NetApp Console 本地部署时选择小型、中型或大型（预览）部署大小。您可以随着环境的增长而增加大小，但不能回退到较小的大小。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和 <block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">正式发布（GA）中支持的 Oracle Database 工作负载</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作负载支持不再处于预览状态，现在在 NetApp Backup and Recovery 中正式可用（GA）。</block>
   <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">现在，您可以从升级控制面板查看整个机队的升级准备情况、CVE 漏洞暴露和 ONTAP 版本分布，并通过自动预检查和升级后检查并行规划多达 10 个系统的升级。跟踪正在进行的升级，并查看整个机队的升级历史记录。ONTAP 升级是 NetApp Console 本地部署中的技术预览。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
+  <block id="59bdfdf7c5aa6dadf6be8814c525fe4d" category="paragraph">管理功能可帮助您设置、保护和维护 NetApp Console 本地部署，包括访问、网络连接、审核、支持数据、迁移和 VM。</block>
+  <block id="04342ad0ca00ed8ff26a725284ae9420" category="paragraph">版本 5.1.0 阻止所有进入 NetApp Console 本地部署的入站流量，TCP 端口 22、443 和 6443 除外。使用其他端口的集成和管理流程，例如访问 TCP 端口 9083 上的 Web 界面，在安装或升级后将停止工作，并且升级不会发出警告。在升级之前，请将它们移至允许的端口，例如端口 443 上的 HTTPS。仅保持所需的最小端口打开可显著改善您的安全状况。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block></block>
 </blocks>
