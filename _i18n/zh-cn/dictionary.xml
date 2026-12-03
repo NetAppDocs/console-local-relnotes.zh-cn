@@ -216,7 +216,6 @@
   <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">规划和监控 ONTAP 升级</block>
   <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">了解 ONTAP 升级</block>
   <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">了解有关监控升级的信息</block>
-  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">您现在可以从升级控制面板查看整个机群的升级准备情况、CVE 暴露情况和 ONTAP 版本分布，并通过自动预检查和后检查来规划单系统升级。跟踪正在进行的升级，并查看整个机群的升级历史记录。ONTAP 升级是 NetApp Console 本地部署中的技术预览。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
   <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">监控 MetroCluster 机群关系</block>
   <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">了解 MetroCluster 机群支持</block>
   <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">现在，您可以在与其他保护关系相同的机群视图中跟踪 ONTAP MetroCluster 保护关系及其运行状况。<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block>。</block>
@@ -278,4 +277,5 @@
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">现在，您可以根据计划管理的存储系统数量，在安装 NetApp Console 本地部署时选择小型、中型或大型（预览）部署大小。您可以随着环境的增长而增加大小，但不能回退到较小的大小。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和 <block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">正式发布（GA）中支持的 Oracle Database 工作负载</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作负载支持不再处于预览状态，现在在 NetApp Backup and Recovery 中正式可用（GA）。</block>
+  <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">现在，您可以从升级控制面板查看整个机队的升级准备情况、CVE 漏洞暴露和 ONTAP 版本分布，并通过自动预检查和升级后检查并行规划多达 10 个系统的升级。跟踪正在进行的升级，并查看整个机队的升级历史记录。ONTAP 升级是 NetApp Console 本地部署中的技术预览。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
 </blocks>
